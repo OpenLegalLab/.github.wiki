@@ -37,3 +37,7 @@
 * https://github.com/SimonEff/Know-how-Management-OLL/
 * [Open_Legal_Lab_Challeneg__Knowhow_Managment_System_2.0r.pdf](https://github.com/user-attachments/files/17734861/Open_Legal_Lab_Challeneg__Knowhow_Managment_System_2.0r.pdf)
 
+## Digitale Nachweise
+* [openlegal.pdf](https://github.com/user-attachments/files/17734980/openlegal.pdf)
+
+
