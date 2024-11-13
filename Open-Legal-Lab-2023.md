@@ -7,3 +7,7 @@
 ## Vollmacht und Delegation im Kontext des E-ID Ökosystem
 * https://github.com/KampfCaspar/eidschemas/blob/main/schemas/001-residence_certificate.schema.md
 * [Open_Legal_Challenge_16_Vollmach_EID_Resulat2_compressed.pdf](https://github.com/user-attachments/files/17735220/Open_Legal_Challenge_16_Vollmach_EID_Resulat2_compressed.pdf)
+
+## Betreibungen qualifiziert, digital zustellen
+* [BU_Future__2._Open_Legal_Lab__Pitch.pdf](https://github.com/user-attachments/files/17735272/BU_Future__2._Open_Legal_Lab__Pitch.pdf)
+
