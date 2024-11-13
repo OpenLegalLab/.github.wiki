@@ -16,6 +16,9 @@
 * https://bgpg.raxal.io/
 * [Legal_Prompt_Builder_nn.pdf](https://github.com/user-attachments/files/17734366/Legal_Prompt_Builder_nn.pdf)
 
+## Plyply - the Smart Compliance-Tool
+* [Complex_Compliance.pdf](https://github.com/user-attachments/files/17735057/Complex_Compliance.pdf)
+
 ## Register für wirtschaftlich Berechtigte BOR
 * [Transparency_by_BOR_and_OGD__Open_Legal_Lab.pdf](https://github.com/user-attachments/files/17734954/Transparency_by_BOR_and_OGD__Open_Legal_Lab.pdf)
 
