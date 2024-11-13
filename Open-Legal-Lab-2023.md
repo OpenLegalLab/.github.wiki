@@ -21,4 +21,7 @@
 * https://github.com/colin-r-carter/legal-instruct/
 * [OpenLegalLab23_Challenges812.pdf](https://github.com/user-attachments/files/17735484/OpenLegalLab23_Challenges812.pdf)
 
+## Federal Supreme Court Data Viewer
+* https://data-viewer-app.shinyapps.io/scd-viewer/
+* [SDC.pdf](https://github.com/user-attachments/files/17735504/SDC.pdf)
 
