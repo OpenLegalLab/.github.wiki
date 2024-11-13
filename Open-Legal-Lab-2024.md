@@ -15,3 +15,7 @@
 ## Legal Prompt Builder
 * https://bgpg.raxal.io/
 * [Legal_Prompt_Builder_nn.pdf](https://github.com/user-attachments/files/17734366/Legal_Prompt_Builder_nn.pdf)
+
+## SCD – Exploring the Federal Supreme Court
+* https://bubbles.legaldata.ch/
+* [slide_scd_bubbles_with_hyperlink.pdf](https://github.com/user-attachments/files/17734431/slide_scd_bubbles_with_hyperlink.pdf)
