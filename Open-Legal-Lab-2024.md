@@ -46,3 +46,7 @@
 ## Verlinkung von Entscheiden. Register für Rückverlinkung
 * https://entscheidsuche.ch/OLL2024.mp4
 * [Verlinkungsregister2.pdf](https://github.com/user-attachments/files/17735014/Verlinkungsregister2.pdf)
+
+## Innocent until prompted guilty
+* https://pad.okfn.de/p/innocentuntilpromptedguilty
+* https://hackmd.io/@oleg/BJW8Xxy1A
