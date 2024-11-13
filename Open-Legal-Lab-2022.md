@@ -28,6 +28,8 @@
 * https://github.com/yannivain/digital-notarial-deed/
 * https://speakerdeck.com/opendatach/open-legal-lab-digitale-notarielle-urkunde
 
+## Textbausteine
+* https://github.com/ilyaskurikhin/OpenLegal
 
 
 
