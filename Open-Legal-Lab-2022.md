@@ -32,5 +32,8 @@
 * https://github.com/ilyaskurikhin/OpenLegal
 * https://github.com/OpenLegalLab/.github/wiki/Open-Legal-Lab-2023#textbausteine-20
 
+## Solar DAO
+* https://tube.switch.ch/embed/3FHPC9C0R6
+
 
 
