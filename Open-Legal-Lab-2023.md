@@ -42,3 +42,4 @@
 * https://github.com/ilyaskurikhin/OpenLegal/blob/main/LegalHackathon.ipynb
 * https://www.omnius.ch/files/textbau/landing_search.html
 * [Presentation](https://docs.google.com/presentation/d/e/2PACX-1vRwIKKw0Mqhz-HEtZTthj6aORMd0aKoEFiYrUcE9cNMlmVMWl9Mozp7sVIYAO3IEJc3Knqzy85GN2wI/embed?start=false&loop=false)
+* https://github.com/OpenLegalLab/.github/wiki/Open-Legal-Lab-2022#textbausteine
