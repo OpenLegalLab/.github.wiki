@@ -13,3 +13,6 @@
 
 ## Improving quality of lawmaking with AI
 * [OpenLegalLabImproving_quality.pdf](https://github.com/user-attachments/files/17735422/OpenLegalLabImproving_quality.pdf)
+
+## Citation Analysis
+* [OLL_CLDS_Challenges.pdf](https://github.com/user-attachments/files/17735451/OLL_CLDS_Challenges.pdf)
