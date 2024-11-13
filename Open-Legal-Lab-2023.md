@@ -16,3 +16,9 @@
 
 ## Citation Analysis
 * [OLL_CLDS_Challenges.pdf](https://github.com/user-attachments/files/17735451/OLL_CLDS_Challenges.pdf)
+
+## Legal Instruct
+* https://github.com/colin-r-carter/legal-instruct/
+* [OpenLegalLab23_Challenges812.pdf](https://github.com/user-attachments/files/17735484/OpenLegalLab23_Challenges812.pdf)
+
+
