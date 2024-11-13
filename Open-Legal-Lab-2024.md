@@ -40,4 +40,6 @@
 ## Digitale Nachweise
 * [openlegal.pdf](https://github.com/user-attachments/files/17734980/openlegal.pdf)
 
-
+## Verlinkung von Entscheiden. Register für Rückverlinkung
+* https://entscheidsuche.ch/OLL2024.mp4
+* [Verlinkungsregister2.pdf](https://github.com/user-attachments/files/17735014/Verlinkungsregister2.pdf)
