@@ -38,6 +38,7 @@
 ## Futuristic Contract For Love Relationships
 
 ## Textbausteine 2.0
+* https://github.com/ilyaskurikhin/OpenLegal
 * https://github.com/ilyaskurikhin/OpenLegal/blob/main/LegalHackathon.ipynb
 * https://www.omnius.ch/files/textbau/landing_search.html
 * [Presentation](https://docs.google.com/presentation/d/e/2PACX-1vRwIKKw0Mqhz-HEtZTthj6aORMd0aKoEFiYrUcE9cNMlmVMWl9Mozp7sVIYAO3IEJc3Knqzy85GN2wI/embed?start=false&loop=false)
