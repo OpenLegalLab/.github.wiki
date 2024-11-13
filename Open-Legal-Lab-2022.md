@@ -35,5 +35,8 @@
 ## Solar DAO
 * https://tube.switch.ch/embed/3FHPC9C0R6
 
+## Deep Learning für Urteilen
+* https://github.com/Mcafee123/OLL-NLP-Summarization/
+
 
 
