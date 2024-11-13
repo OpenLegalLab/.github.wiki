@@ -11,3 +11,7 @@
 ## Legal Reasoning AI
 * https://github.com/access2justice/law-bot/
 * [Presentation_Legal_Tech_Forumkomprimiert2.pdf](https://github.com/user-attachments/files/17733768/Presentation_Legal_Tech_Forumkomprimiert2.pdf)
+
+## Legal Prompt Builder
+* https://bgpg.raxal.io/
+* [Legal_Prompt_Builder_nn.pdf](https://github.com/user-attachments/files/17734366/Legal_Prompt_Builder_nn.pdf)
