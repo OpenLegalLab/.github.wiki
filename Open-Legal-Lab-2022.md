@@ -16,3 +16,18 @@
 
 ## Twitterbot
 * https://github.com/colin-r-carter/BGer_Twitterbot/
+
+## Fachrepositorium Recht
+* https://speakerdeck.com/opendatach/open-legal-lab-repositorium-dot-ch
+
+## Legal Overview (2022)
+
+## Kantonale Bestrafung (2022)
+
+## Digitale notarielle Urkunde
+* https://github.com/yannivain/digital-notarial-deed/
+* https://speakerdeck.com/opendatach/open-legal-lab-digitale-notarielle-urkunde
+
+
+
+
