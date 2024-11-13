@@ -30,4 +30,7 @@
 ## E-ID für juristische Personen
 * [EID_für_eine_juristische_Person.pdf](https://github.com/user-attachments/files/17734823/EID_fur_eine_juristische_Person.pdf)
 
+## Know-how Management System
+* https://github.com/SimonEff/Know-how-Management-OLL/
+* [Open_Legal_Lab_Challeneg__Knowhow_Managment_System_2.0r.pdf](https://github.com/user-attachments/files/17734861/Open_Legal_Lab_Challeneg__Knowhow_Managment_System_2.0r.pdf)
 
