@@ -26,3 +26,8 @@
 ## Repositorium.ch Boost
 * https://repositorium.ch/
 * [Repositorium_OLL_2024.pdf](https://github.com/user-attachments/files/17734796/Repositorium_OLL_2024.pdf)
+
+## E-ID für juristische Personen
+* [EID_für_eine_juristische_Person.pdf](https://github.com/user-attachments/files/17734823/EID_fur_eine_juristische_Person.pdf)
+
+
