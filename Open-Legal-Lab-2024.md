@@ -19,7 +19,10 @@
 ## Legal Lens: Tailored Case Notification
 * [OLL2024_Result_LegalLens_copy_3min.pdf](https://github.com/user-attachments/files/17734723/OLL2024_Result_LegalLens_copy_3min.pdf)
 
-
 ## SCD – Exploring the Federal Supreme Court
 * https://bubbles.legaldata.ch/
 * [slide_scd_bubbles_with_hyperlink.pdf](https://github.com/user-attachments/files/17734431/slide_scd_bubbles_with_hyperlink.pdf)
+
+## Repositorium.ch Boost
+* https://repositorium.ch/
+* [Repositorium_OLL_2024.pdf](https://github.com/user-attachments/files/17734796/Repositorium_OLL_2024.pdf)
