@@ -38,5 +38,6 @@
 ## Deep Learning für Urteilen
 * https://github.com/Mcafee123/OLL-NLP-Summarization/
 
-
+## Aditum - Digitaler Zugang zum Gericht
+* https://tube.switch.ch/embed/gayE2ZCogE
 
