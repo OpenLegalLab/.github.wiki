@@ -11,3 +11,5 @@
 ## Betreibungen qualifiziert, digital zustellen
 * [BU_Future__2._Open_Legal_Lab__Pitch.pdf](https://github.com/user-attachments/files/17735272/BU_Future__2._Open_Legal_Lab__Pitch.pdf)
 
+## Improving quality of lawmaking with AI
+* [OpenLegalLabImproving_quality.pdf](https://github.com/user-attachments/files/17735422/OpenLegalLabImproving_quality.pdf)
