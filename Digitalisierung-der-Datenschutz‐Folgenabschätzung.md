@@ -2,4 +2,5 @@ Das Datenschutzgesetz verlangt die Durchführung einer Datenschutz-Folgenabschä
 
 Langfristig könnte dieses digitale Werkzeug als Grundlage für ein interoperables, medienbruchfreies Rechtsetzungsverfahren dienen, das stetig mit anderen Verfahrensschritten verbunden wird. Somit kann die Digitalisierung der DSFA einen wichtigen Schritt zur umfassenden Digitalisierung des gesamten Rechtsetzungsverfahrens darstellen.
 
-[Weiterführende Hinweise](https://backend.edoeb.admin.ch/fileservice/sdweb-docs-prod-edoebch-files/files/2024/11/05/acacdc84-0250-4803-b3d7-68a9742d9565.pdf)
+- [Weiterführende Hinweise](https://backend.edoeb.admin.ch/fileservice/sdweb-docs-prod-edoebch-files/files/2024/11/05/acacdc84-0250-4803-b3d7-68a9742d9565.pdf)
+- [Referenz Applikation](https://erarbeiten.digitalcheck.bund.de/?ref=digitale-verwaltung/)
