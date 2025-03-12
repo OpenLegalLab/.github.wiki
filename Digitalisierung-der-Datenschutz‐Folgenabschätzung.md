@@ -1,6 +1,0 @@
-Das Datenschutzgesetz verlangt die Durchführung einer Datenschutz-Folgenabschätzung (DSFA), wenn die Bearbeitung von Personendaten ein hohes Risiko für die Rechte der Betroffenen darstellen könnte, was auch im Rahmen des Rechtsetzungsverfahrens des Bundes notwendig ist. Bisher fehlt jedoch ein digitales Tool, das den Prozess der DSFA effizient unterstützt und vereinfacht. Ein solches Tool könnte die Prüfung automatisieren und sicherstellen, dass alle rechtlichen Anforderungen vereinfacht überprüft und erfüllt werden. 
-
-Langfristig könnte dieses digitale Werkzeug als Grundlage für ein interoperables, medienbruchfreies Rechtsetzungsverfahren dienen, das stetig mit anderen Verfahrensschritten verbunden wird. Somit kann die Digitalisierung der DSFA einen wichtigen Schritt zur umfassenden Digitalisierung des gesamten Rechtsetzungsverfahrens darstellen.
-
-- [Weiterführende Hinweise](https://backend.edoeb.admin.ch/fileservice/sdweb-docs-prod-edoebch-files/files/2024/11/05/acacdc84-0250-4803-b3d7-68a9742d9565.pdf)
-- [Referenz Applikation](https://erarbeiten.digitalcheck.bund.de/?ref=digitale-verwaltung/)
