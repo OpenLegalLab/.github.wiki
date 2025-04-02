@@ -1,4 +1,4 @@
-# Project board: https://openlegallab.vercel.app/
+# Project board: [openlegallab.bb.dribdat.cc](https://openlegallab.bb.dribdat.cc/)
 
 ## BBS Rust Library PoC for Open Legal Lab 2024
 * https://github.com/devobern/eid-rust-poc/
