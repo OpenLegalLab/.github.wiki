@@ -1,3 +1,5 @@
+# Project board: https://openlegallab.vercel.app/
+
 ## BBS Rust Library PoC for Open Legal Lab 2024
 * https://github.com/devobern/eid-rust-poc/
 * [Unlinkability_beim_Vorweisen_einer_EID.pdf](https://github.com/user-attachments/files/17733592/Unlinkability_beim_Vorweisen_einer_EID.pdf)
