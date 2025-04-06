@@ -24,7 +24,6 @@
 * [Discussion 7](https://github.com/orgs/OpenLegalLab/discussions/7)
 * [Discussion 12](https://github.com/orgs/OpenLegalLab/discussions/12)
 ### Zuweisen
-* [Discussion 7](https://github.com/orgs/OpenLegalLab/discussions/7)
 * [Discussion 8](https://github.com/orgs/OpenLegalLab/discussions/8)
 * [Discussion 16](https://github.com/orgs/OpenLegalLab/discussions/16)
 * [Discussion 17](https://github.com/orgs/OpenLegalLab/discussions/17)
