@@ -8,7 +8,8 @@
 * [Discussion 19](https://github.com/orgs/OpenLegalLab/discussions/19)
 ## Working Title Simpler Zugang zum kantonalen Recht
 * [Discussion 20](https://github.com/orgs/OpenLegalLab/discussions/20)
-## Working Title 6
+## Working Title Beweisverfügung vorschlagen
+* [Discussion 4](https://github.com/orgs/OpenLegalLab/discussions/4)
 ## Working Title 7
 ## Working Title 8
 ## Working Title 9
@@ -23,7 +24,7 @@
 
 
 
-* [Discussion 4](https://github.com/orgs/OpenLegalLab/discussions/4)
+
 * [Discussion 5](https://github.com/orgs/OpenLegalLab/discussions/5)
 * [Discussion 7](https://github.com/orgs/OpenLegalLab/discussions/7)
 * [Discussion 8](https://github.com/orgs/OpenLegalLab/discussions/8)
