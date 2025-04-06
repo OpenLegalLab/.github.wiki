@@ -1,4 +1,5 @@
 ## OpenJustice Challenge: Open Source Legal AI für die Schweiz #14
+* https://github.com/orgs/OpenLegalLab/discussions/14
 ## Working Title 2
 ## Working Title 3
 ## Working Title 4
