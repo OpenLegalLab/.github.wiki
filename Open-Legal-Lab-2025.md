@@ -4,7 +4,8 @@
 * [Discussion 13](https://github.com/orgs/OpenLegalLab/discussions/13) und [Discussion 15](https://github.com/orgs/OpenLegalLab/discussions/15) zusammengelegt
 ## Working Title Datenschutzbestimmungen Business Analyse
 * [Discussion 1](https://github.com/orgs/OpenLegalLab/discussions/1)
-## Working Title 4
+## Working Title Manona.ch – Mandanten-Onboarding-Agent
+* [Discussion 19](https://github.com/orgs/OpenLegalLab/discussions/19)
 ## Working Title 5
 ## Working Title 6
 ## Working Title 7
@@ -31,5 +32,5 @@
 * [Discussion 16](https://github.com/orgs/OpenLegalLab/discussions/16)
 * [Discussion 17](https://github.com/orgs/OpenLegalLab/discussions/17)
 * [Discussion 18](https://github.com/orgs/OpenLegalLab/discussions/18)
-* [Discussion 19](https://github.com/orgs/OpenLegalLab/discussions/19)
+
 * [Discussion 20](https://github.com/orgs/OpenLegalLab/discussions/20)
