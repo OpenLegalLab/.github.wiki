@@ -31,4 +31,4 @@
 * [Discussion 17](https://github.com/orgs/OpenLegalLab/discussions/17)
 * [Discussion 18](https://github.com/orgs/OpenLegalLab/discussions/18)
 * [Discussion 19](https://github.com/orgs/OpenLegalLab/discussions/19)
-* [Discussion 19](https://github.com/orgs/OpenLegalLab/discussions/20)
+* [Discussion 20](https://github.com/orgs/OpenLegalLab/discussions/20)
