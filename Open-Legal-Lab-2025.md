@@ -15,8 +15,12 @@
 ## Working Title Chatbot für RAG, Synthese und Rechtsvergleich
 * [Discussion 10](https://github.com/orgs/OpenLegalLab/discussions/10)
 * [Discussion 5](https://github.com/orgs/OpenLegalLab/discussions/5)
-## Working Title 9
-## Working Title 10
+## Working Title KI-Agent zur Verringerung administrativer Tätigkeiten
+* [Discussion 17](https://github.com/orgs/OpenLegalLab/discussions/17)
+* [Discussion 18](https://github.com/orgs/OpenLegalLab/discussions/18)
+## Working Title Definitionssuche im Bundesrecht / «Normenscreening»-Tool
+* [Discussion 8](https://github.com/orgs/OpenLegalLab/discussions/8)
+* [Discussion 16](https://github.com/orgs/OpenLegalLab/discussions/16) 
 ## Link to discussions
 ### Zurückgezogen
 * [Discussion 3](https://github.com/orgs/OpenLegalLab/discussions/3)
