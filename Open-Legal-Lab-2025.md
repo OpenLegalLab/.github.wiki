@@ -1,5 +1,5 @@
 ## OpenJustice Challenge: Open Source Legal AI für die Schweiz #14
-* [Discussion](https://github.com/orgs/OpenLegalLab/discussions/14)
+* [Discussion 14](https://github.com/orgs/OpenLegalLab/discussions/14)
 ## Working Title Decision prediction
 * [Discussion 13](https://github.com/orgs/OpenLegalLab/discussions/13) und [Discussion 15](https://github.com/orgs/OpenLegalLab/discussions/15) zusammengelegt
 ## Working Title 3
