@@ -10,7 +10,8 @@
 * [Discussion 20](https://github.com/orgs/OpenLegalLab/discussions/20)
 ## Working Title Beweisverfügung vorschlagen
 * [Discussion 4](https://github.com/orgs/OpenLegalLab/discussions/4)
-## Working Title 7
+## Working Title KI Fallbeispiel Generator für das StGB
+* [Discussion 11](https://github.com/orgs/OpenLegalLab/discussions/11)
 ## Working Title 8
 ## Working Title 9
 ## Working Title 10
@@ -29,7 +30,7 @@
 * [Discussion 7](https://github.com/orgs/OpenLegalLab/discussions/7)
 * [Discussion 8](https://github.com/orgs/OpenLegalLab/discussions/8)
 * [Discussion 10](https://github.com/orgs/OpenLegalLab/discussions/10)
-* [Discussion 11](https://github.com/orgs/OpenLegalLab/discussions/11)
+
 
 * [Discussion 16](https://github.com/orgs/OpenLegalLab/discussions/16)
 * [Discussion 17](https://github.com/orgs/OpenLegalLab/discussions/17)
