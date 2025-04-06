@@ -12,7 +12,9 @@
 * [Discussion 4](https://github.com/orgs/OpenLegalLab/discussions/4)
 ## Working Title KI Fallbeispiel Generator für das StGB
 * [Discussion 11](https://github.com/orgs/OpenLegalLab/discussions/11)
-## Working Title 8
+## Working Title Chatbot für RAG, Synthese und Rechtsvergleich
+* [Discussion 10](https://github.com/orgs/OpenLegalLab/discussions/10)
+* [Discussion 5](https://github.com/orgs/OpenLegalLab/discussions/5)
 ## Working Title 9
 ## Working Title 10
 ## Link to discussions
@@ -22,16 +24,8 @@
 * [Discussion 7](https://github.com/orgs/OpenLegalLab/discussions/7)
 * [Discussion 12](https://github.com/orgs/OpenLegalLab/discussions/12)
 ### Zuweisen
-
-
-
-
-* [Discussion 5](https://github.com/orgs/OpenLegalLab/discussions/5)
 * [Discussion 7](https://github.com/orgs/OpenLegalLab/discussions/7)
 * [Discussion 8](https://github.com/orgs/OpenLegalLab/discussions/8)
-* [Discussion 10](https://github.com/orgs/OpenLegalLab/discussions/10)
-
-
 * [Discussion 16](https://github.com/orgs/OpenLegalLab/discussions/16)
 * [Discussion 17](https://github.com/orgs/OpenLegalLab/discussions/17)
 * [Discussion 18](https://github.com/orgs/OpenLegalLab/discussions/18)
