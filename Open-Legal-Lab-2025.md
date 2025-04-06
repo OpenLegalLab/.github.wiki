@@ -21,15 +21,9 @@
 ## Working Title Definitionssuche im Bundesrecht / «Normenscreening»-Tool
 * [Discussion 8](https://github.com/orgs/OpenLegalLab/discussions/8)
 * [Discussion 16](https://github.com/orgs/OpenLegalLab/discussions/16) 
-## Link to discussions
-### Zurückgezogen
+## Zurückgezogen
 * [Discussion 3](https://github.com/orgs/OpenLegalLab/discussions/3)
 * [Discussion 6](https://github.com/orgs/OpenLegalLab/discussions/6)
 * [Discussion 7](https://github.com/orgs/OpenLegalLab/discussions/7)
 * [Discussion 12](https://github.com/orgs/OpenLegalLab/discussions/12)
-### Zuweisen
-* [Discussion 8](https://github.com/orgs/OpenLegalLab/discussions/8)
-* [Discussion 16](https://github.com/orgs/OpenLegalLab/discussions/16)
-* [Discussion 17](https://github.com/orgs/OpenLegalLab/discussions/17)
-* [Discussion 18](https://github.com/orgs/OpenLegalLab/discussions/18)
 
