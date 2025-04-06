@@ -2,7 +2,8 @@
 * [Discussion 14](https://github.com/orgs/OpenLegalLab/discussions/14)
 ## Working Title Decision prediction
 * [Discussion 13](https://github.com/orgs/OpenLegalLab/discussions/13) und [Discussion 15](https://github.com/orgs/OpenLegalLab/discussions/15) zusammengelegt
-## Working Title 3
+## Working Title Datenschutzbestimmungen Business Analyse
+* [Discussion 1](https://github.com/orgs/OpenLegalLab/discussions/1)
 ## Working Title 4
 ## Working Title 5
 ## Working Title 6
@@ -18,7 +19,7 @@
 * [Discussion 12](https://github.com/orgs/OpenLegalLab/discussions/12)
 ### Zuweisen
 
-* [Discussion 1](https://github.com/orgs/OpenLegalLab/discussions/1)
+
 
 * [Discussion 4](https://github.com/orgs/OpenLegalLab/discussions/4)
 * [Discussion 5](https://github.com/orgs/OpenLegalLab/discussions/5)
