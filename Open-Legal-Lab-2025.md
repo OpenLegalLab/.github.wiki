@@ -6,7 +6,8 @@
 * [Discussion 1](https://github.com/orgs/OpenLegalLab/discussions/1)
 ## Working Title Manona.ch – Mandanten-Onboarding-Agent
 * [Discussion 19](https://github.com/orgs/OpenLegalLab/discussions/19)
-## Working Title 5
+## Working Title Simpler Zugang zum kantonalen Recht
+* [Discussion 20](https://github.com/orgs/OpenLegalLab/discussions/20)
 ## Working Title 6
 ## Working Title 7
 ## Working Title 8
@@ -33,4 +34,3 @@
 * [Discussion 17](https://github.com/orgs/OpenLegalLab/discussions/17)
 * [Discussion 18](https://github.com/orgs/OpenLegalLab/discussions/18)
 
-* [Discussion 20](https://github.com/orgs/OpenLegalLab/discussions/20)
