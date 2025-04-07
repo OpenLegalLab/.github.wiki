@@ -11,7 +11,6 @@
 
 ## «Normenscreening»-Tool leX-Ray
 * [Discussion 8](https://github.com/orgs/OpenLegalLab/discussions/8)
-* https://leX-Ray
 
 ## Chatbot für RAG, Synthese und Rechtsvergleich
 * [Discussion 10](https://github.com/orgs/OpenLegalLab/discussions/10)
