@@ -28,10 +28,10 @@
 * https://drive.proton.me/urls/GXTJ030C7C#QeUhIGo2IN25
 * Repository: 
 
-## Definitionssuche im Bundesrecht
+## \#16 Definitionssuche im Bundesrecht
 * [Discussion 16](https://github.com/orgs/OpenLegalLab/discussions/16) 
 
-## Legal Workflows - KI-Agent zur Verringerung administrativer Tätigkeiten
+## \#17 + \#18 Legal Workflows - KI-Agent zur Verringerung administrativer Tätigkeiten
 * [Discussion 17](https://github.com/orgs/OpenLegalLab/discussions/17)
 * [Discussion 18](https://github.com/orgs/OpenLegalLab/discussions/18)
 
