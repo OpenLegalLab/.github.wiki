@@ -1,4 +1,4 @@
-## Working Title Datenschutzbestimmungen Business Analyse
+## Datenschutzbestimmungen toolunterstützt entwickeln
 * [Discussion 1](https://github.com/orgs/OpenLegalLab/discussions/1)
 ## Working Title OpenJustice Challenge: Open Source Legal AI für die Schweiz
 * [Discussion 14](https://github.com/orgs/OpenLegalLab/discussions/14)
