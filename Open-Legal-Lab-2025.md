@@ -1,6 +1,13 @@
 ## Datenschutzbestimmungen toolunterstützt entwickeln
 * [Discussion 1](https://github.com/orgs/OpenLegalLab/discussions/1)
 * Repository:
+
+## Working Title Beweisverfügung vorschlagen
+* [Discussion 4](https://github.com/orgs/OpenLegalLab/discussions/4)
+
+## Upload und Analyse gescannter PDFs
+* [Discussion 5](https://github.com/orgs/OpenLegalLab/discussions/5)
+
 ## Working Title OpenJustice Challenge: Open Source Legal AI für die Schweiz
 * [Discussion 14](https://github.com/orgs/OpenLegalLab/discussions/14)
 ## Working Title Decision prediction
@@ -10,13 +17,12 @@
 * [Discussion 19](https://github.com/orgs/OpenLegalLab/discussions/19)
 ## Working Title Simpler Zugang zum kantonalen Recht
 * [Discussion 20](https://github.com/orgs/OpenLegalLab/discussions/20)
-## Working Title Beweisverfügung vorschlagen
-* [Discussion 4](https://github.com/orgs/OpenLegalLab/discussions/4)
+
 ## Working Title KI Fallbeispiel Generator für das StGB
 * [Discussion 11](https://github.com/orgs/OpenLegalLab/discussions/11)
 ## Working Title Chatbot für RAG, Synthese und Rechtsvergleich
 * [Discussion 10](https://github.com/orgs/OpenLegalLab/discussions/10)
-* [Discussion 5](https://github.com/orgs/OpenLegalLab/discussions/5)
+
 ## Working Title KI-Agent zur Verringerung administrativer Tätigkeiten
 * [Discussion 17](https://github.com/orgs/OpenLegalLab/discussions/17)
 * [Discussion 18](https://github.com/orgs/OpenLegalLab/discussions/18)
