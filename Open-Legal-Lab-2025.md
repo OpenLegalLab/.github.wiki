@@ -9,7 +9,7 @@
 * [Discussion 5](https://github.com/orgs/OpenLegalLab/discussions/5)
 * https://iuslex.cloud/
 
-## «Normenscreening»-Tool leX-Ray
+## \#8 «Normenscreening»-Tool leX-Ray
 * [Discussion 8](https://github.com/orgs/OpenLegalLab/discussions/8)
 
 ## Chatbot für RAG, Synthese und Rechtsvergleich
