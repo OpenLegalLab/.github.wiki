@@ -1,6 +1,6 @@
 ## \#1 Datenschutzbestimmungen toolunterstützt entwickeln
 * [Discussion 1](https://github.com/orgs/OpenLegalLab/discussions/1)
-* [Repository](https://github.com/quadratecode/oll-2025-prigen)
+* [Repository oll-2025-prigen](https://github.com/quadratecode/oll-2025-prigen)
 
 ## \#4 Beweisverfügung
 * [Discussion 4](https://github.com/orgs/OpenLegalLab/discussions/4)
