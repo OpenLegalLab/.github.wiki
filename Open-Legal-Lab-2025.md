@@ -32,9 +32,10 @@
 ## Working Title Definitionssuche im Bundesrecht
 * [Discussion 16](https://github.com/orgs/OpenLegalLab/discussions/16) 
 
-## Working Title KI-Agent zur Verringerung administrativer Tätigkeiten
+## Legal Workflows - KI-Agent zur Verringerung administrativer Tätigkeiten
 * [Discussion 17](https://github.com/orgs/OpenLegalLab/discussions/17)
 * [Discussion 18](https://github.com/orgs/OpenLegalLab/discussions/18)
+
 
 ## Manona.ch – Mandanten-Onboarding-Agent
 * [Discussion 19](https://github.com/orgs/OpenLegalLab/discussions/19)
