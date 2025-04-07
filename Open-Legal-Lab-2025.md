@@ -31,7 +31,7 @@
 ## \#16 Definitionssuche im Bundesrecht
 * [Discussion 16](https://github.com/orgs/OpenLegalLab/discussions/16) 
 
-## \#17 + \#18 Legal Workflows - KI-Agent zur Verringerung administrativer Tätigkeiten
+## \#17 + \#18 Legal Workflows
 * [Discussion 17](https://github.com/orgs/OpenLegalLab/discussions/17)
 * [Discussion 18](https://github.com/orgs/OpenLegalLab/discussions/18)
 
