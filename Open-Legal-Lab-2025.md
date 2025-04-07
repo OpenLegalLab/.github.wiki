@@ -36,11 +36,11 @@
 * [Discussion 18](https://github.com/orgs/OpenLegalLab/discussions/18)
 
 
-## Manona.ch – Mandanten-Onboarding-Agent
+## \#19 Manona.ch – Mandanten-Onboarding-Agent
 * [Discussion 19](https://github.com/orgs/OpenLegalLab/discussions/19)
 * https://manona.ch
 
-## Simpler Zugang zum kantonalen Recht
+## \#20 Simpler Zugang zum kantonalen Recht
 * [Discussion 20](https://github.com/orgs/OpenLegalLab/discussions/20)
 * https://gsetz.li
 
