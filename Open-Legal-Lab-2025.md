@@ -7,7 +7,7 @@
 
 ## Upload und Analyse gescannter PDFs
 * [Discussion 5](https://github.com/orgs/OpenLegalLab/discussions/5)
-* https://uselex.cloud
+* https://iuslex.cloud/
 
 ## «Normenscreening»-Tool leX-Ray
 * [Discussion 8](https://github.com/orgs/OpenLegalLab/discussions/8)
