@@ -12,14 +12,14 @@
 ## \#8 «Normenscreening»-Tool leX-Ray
 * [Discussion 8](https://github.com/orgs/OpenLegalLab/discussions/8)
 
-## Chatbot für RAG, Synthese und Rechtsvergleich
+## \#10 Chatbot für RAG, Synthese und Rechtsvergleich
 * [Discussion 10](https://github.com/orgs/OpenLegalLab/discussions/10)
 
-## KI Fallbeispiel Generator für das StGB
+## \#11 KI Fallbeispiel Generator für das StGB
 * [Discussion 11](https://github.com/orgs/OpenLegalLab/discussions/11)
 * https://kifg-legal.web.app
 
-## Predictable unpredictable
+## \#13 + \#15 Predictable unpredictable
 * [Discussion 13](https://github.com/orgs/OpenLegalLab/discussions/13)
 * [Discussion 15](https://github.com/orgs/OpenLegalLab/discussions/15)
 
