@@ -13,7 +13,7 @@
 * [Discussion 8](https://github.com/orgs/OpenLegalLab/discussions/8)
 * https://leX-Ray
 
-## Working Title Chatbot für RAG, Synthese und Rechtsvergleich
+## Chatbot für RAG, Synthese und Rechtsvergleich
 * [Discussion 10](https://github.com/orgs/OpenLegalLab/discussions/10)
 
 ## Working Title KI Fallbeispiel Generator für das StGB
