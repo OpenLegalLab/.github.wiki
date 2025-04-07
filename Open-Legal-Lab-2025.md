@@ -9,8 +9,10 @@
 * [Discussion 5](https://github.com/orgs/OpenLegalLab/discussions/5)
 * https://uselex.cloud
 
-## Working Title OpenJustice Challenge: Open Source Legal AI für die Schweiz
+## OpenJustice Challenge: Open Source Legal AI für die Schweiz
 * [Discussion 14](https://github.com/orgs/OpenLegalLab/discussions/14)
+* https://drive.proton.me/urls/GXTJ030C7C#QeUhIGo2IN25
+* Repository: 
 ## Working Title Decision prediction
 * [Discussion 13](https://github.com/orgs/OpenLegalLab/discussions/13)
 * [Discussion 15](https://github.com/orgs/OpenLegalLab/discussions/15)
