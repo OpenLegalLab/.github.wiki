@@ -9,6 +9,10 @@
 * [Discussion 5](https://github.com/orgs/OpenLegalLab/discussions/5)
 * https://uselex.cloud
 
+## «Normenscreening»-Tool leXRay
+* [Discussion 8](https://github.com/orgs/OpenLegalLab/discussions/8)
+* https://leX-Ray
+
 ## OpenJustice Challenge: Open Source Legal AI für die Schweiz
 * [Discussion 14](https://github.com/orgs/OpenLegalLab/discussions/14)
 * https://drive.proton.me/urls/GXTJ030C7C#QeUhIGo2IN25
