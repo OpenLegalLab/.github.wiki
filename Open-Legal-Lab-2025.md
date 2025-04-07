@@ -9,17 +9,19 @@
 * [Discussion 5](https://github.com/orgs/OpenLegalLab/discussions/5)
 * https://uselex.cloud
 
-## «Normenscreening»-Tool leXRay
+## «Normenscreening»-Tool leX-Ray
 * [Discussion 8](https://github.com/orgs/OpenLegalLab/discussions/8)
 * https://leX-Ray
+
+## Decision prediction
+* [Discussion 13](https://github.com/orgs/OpenLegalLab/discussions/13)
+* [Discussion 15](https://github.com/orgs/OpenLegalLab/discussions/15)
 
 ## OpenJustice Challenge: Open Source Legal AI für die Schweiz
 * [Discussion 14](https://github.com/orgs/OpenLegalLab/discussions/14)
 * https://drive.proton.me/urls/GXTJ030C7C#QeUhIGo2IN25
 * Repository: 
-## Working Title Decision prediction
-* [Discussion 13](https://github.com/orgs/OpenLegalLab/discussions/13)
-* [Discussion 15](https://github.com/orgs/OpenLegalLab/discussions/15)
+
 ## Working Title Manona.ch – Mandanten-Onboarding-Agent
 * [Discussion 19](https://github.com/orgs/OpenLegalLab/discussions/19)
 ## Working Title Simpler Zugang zum kantonalen Recht
