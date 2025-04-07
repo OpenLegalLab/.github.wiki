@@ -1,10 +1,10 @@
+## Working Title Datenschutzbestimmungen Business Analyse
+* [Discussion 1](https://github.com/orgs/OpenLegalLab/discussions/1)
 ## Working Title OpenJustice Challenge: Open Source Legal AI für die Schweiz
 * [Discussion 14](https://github.com/orgs/OpenLegalLab/discussions/14)
 ## Working Title Decision prediction
 * [Discussion 13](https://github.com/orgs/OpenLegalLab/discussions/13)
 * [Discussion 15](https://github.com/orgs/OpenLegalLab/discussions/15)
-## Working Title Datenschutzbestimmungen Business Analyse
-* [Discussion 1](https://github.com/orgs/OpenLegalLab/discussions/1)
 ## Working Title Manona.ch – Mandanten-Onboarding-Agent
 * [Discussion 19](https://github.com/orgs/OpenLegalLab/discussions/19)
 ## Working Title Simpler Zugang zum kantonalen Recht
