@@ -7,6 +7,7 @@
 
 ## Upload und Analyse gescannter PDFs
 * [Discussion 5](https://github.com/orgs/OpenLegalLab/discussions/5)
+* https://uselex.cloud
 
 ## Working Title OpenJustice Challenge: Open Source Legal AI für die Schweiz
 * [Discussion 14](https://github.com/orgs/OpenLegalLab/discussions/14)
