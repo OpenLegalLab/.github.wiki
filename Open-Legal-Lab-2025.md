@@ -13,7 +13,7 @@
 * [Discussion 8](https://github.com/orgs/OpenLegalLab/discussions/8)
 * https://leX-Ray
 
-## Decision prediction
+## Predictable unpredictable
 * [Discussion 13](https://github.com/orgs/OpenLegalLab/discussions/13)
 * [Discussion 15](https://github.com/orgs/OpenLegalLab/discussions/15)
 
