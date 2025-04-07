@@ -2,7 +2,7 @@
 * [Discussion 1](https://github.com/orgs/OpenLegalLab/discussions/1)
 * Repository:
 
-## Working Title Beweisverfügung vorschlagen
+## Beweisverfügung
 * [Discussion 4](https://github.com/orgs/OpenLegalLab/discussions/4)
 
 ## Upload und Analyse gescannter PDFs
