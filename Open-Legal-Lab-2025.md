@@ -16,8 +16,9 @@
 ## Chatbot für RAG, Synthese und Rechtsvergleich
 * [Discussion 10](https://github.com/orgs/OpenLegalLab/discussions/10)
 
-## Working Title KI Fallbeispiel Generator für das StGB
+## KI Fallbeispiel Generator für das StGB
 * [Discussion 11](https://github.com/orgs/OpenLegalLab/discussions/11)
+* https://kifg-legal.web.app
 
 ## Predictable unpredictable
 * [Discussion 13](https://github.com/orgs/OpenLegalLab/discussions/13)
