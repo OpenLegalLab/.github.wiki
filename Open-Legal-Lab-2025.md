@@ -13,6 +13,12 @@
 * [Discussion 8](https://github.com/orgs/OpenLegalLab/discussions/8)
 * https://leX-Ray
 
+## Working Title Chatbot für RAG, Synthese und Rechtsvergleich
+* [Discussion 10](https://github.com/orgs/OpenLegalLab/discussions/10)
+
+## Working Title KI Fallbeispiel Generator für das StGB
+* [Discussion 11](https://github.com/orgs/OpenLegalLab/discussions/11)
+
 ## Predictable unpredictable
 * [Discussion 13](https://github.com/orgs/OpenLegalLab/discussions/13)
 * [Discussion 15](https://github.com/orgs/OpenLegalLab/discussions/15)
@@ -22,22 +28,19 @@
 * https://drive.proton.me/urls/GXTJ030C7C#QeUhIGo2IN25
 * Repository: 
 
-## Working Title Manona.ch – Mandanten-Onboarding-Agent
-* [Discussion 19](https://github.com/orgs/OpenLegalLab/discussions/19)
-## Working Title Simpler Zugang zum kantonalen Recht
-* [Discussion 20](https://github.com/orgs/OpenLegalLab/discussions/20)
-
-## Working Title KI Fallbeispiel Generator für das StGB
-* [Discussion 11](https://github.com/orgs/OpenLegalLab/discussions/11)
-## Working Title Chatbot für RAG, Synthese und Rechtsvergleich
-* [Discussion 10](https://github.com/orgs/OpenLegalLab/discussions/10)
+## Working Title Definitionssuche im Bundesrecht
+* [Discussion 16](https://github.com/orgs/OpenLegalLab/discussions/16) 
 
 ## Working Title KI-Agent zur Verringerung administrativer Tätigkeiten
 * [Discussion 17](https://github.com/orgs/OpenLegalLab/discussions/17)
 * [Discussion 18](https://github.com/orgs/OpenLegalLab/discussions/18)
-## Working Title Definitionssuche im Bundesrecht / «Normenscreening»-Tool
-* [Discussion 8](https://github.com/orgs/OpenLegalLab/discussions/8)
-* [Discussion 16](https://github.com/orgs/OpenLegalLab/discussions/16) 
+
+## Working Title Manona.ch – Mandanten-Onboarding-Agent
+* [Discussion 19](https://github.com/orgs/OpenLegalLab/discussions/19)
+
+## Working Title Simpler Zugang zum kantonalen Recht
+* [Discussion 20](https://github.com/orgs/OpenLegalLab/discussions/20)
+
 ## Zurückgezogen
 * [Discussion 3](https://github.com/orgs/OpenLegalLab/discussions/3)
 * [Discussion 6](https://github.com/orgs/OpenLegalLab/discussions/6)
