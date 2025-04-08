@@ -17,7 +17,7 @@
 
 ## \#10 Chatbot für RAG, Synthese und Rechtsvergleich
 * [Discussion 10](https://github.com/orgs/OpenLegalLab/discussions/10)
-* [10_Legal Challenge Presentation 07.04.2025 def.pdf](https://github.com/user-attachments/files/19644925/10_Legal.Challenge.Presentation.07.04.2025.def.pdf)
+* [Presentation](https://github.com/user-attachments/files/19644925/10_Legal.Challenge.Presentation.07.04.2025.def.pdf)
 
 ## \#11 KI Fallbeispiel Generator für das StGB
 * [Discussion 11](https://github.com/orgs/OpenLegalLab/discussions/11)
