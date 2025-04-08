@@ -1,6 +1,7 @@
 ## \#1 Datenschutzbestimmungen toolunterstützt entwickeln
 * [Discussion 1](https://github.com/orgs/OpenLegalLab/discussions/1)
 * [Repository oll-2025-prigen](https://github.com/quadratecode/oll-2025-prigen)
+* [1_Präsentation Challenge Ivan und Metkel - OLL -Schlusspräsi.pptx](https://github.com/user-attachments/files/19644760/1_Prasentation.Challenge.Ivan.und.Metkel.-.OLL.-Schlussprasi.pptx)
 
 ## \#4 Beweisverfügung
 * [Discussion 4](https://github.com/orgs/OpenLegalLab/discussions/4)
