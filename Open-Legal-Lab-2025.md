@@ -52,6 +52,7 @@
 ## \#20 Simpler Zugang zum kantonalen Recht
 * [Discussion 20](https://github.com/orgs/OpenLegalLab/discussions/20)
 * https://gsetz.li
+* [Presentation](https://github.com/user-attachments/files/19648893/gsetzli.pdf)
 
 ## Zurückgezogen
 * [Discussion 3](https://github.com/orgs/OpenLegalLab/discussions/3)
