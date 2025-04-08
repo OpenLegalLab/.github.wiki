@@ -9,6 +9,7 @@
 ## \#5 Upload und Analyse gescannter PDFs
 * [Discussion 5](https://github.com/orgs/OpenLegalLab/discussions/5)
 * https://iuslex.cloud/
+* [5_FinalPrasi_Challenge.5.pptx](https://github.com/user-attachments/files/19644809/5_FinalPrasi_Challenge.5.pptx)
 
 ## \#8 «Normenscreening»-Tool leX-Ray
 * [Discussion 8](https://github.com/orgs/OpenLegalLab/discussions/8)
