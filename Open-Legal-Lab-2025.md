@@ -15,7 +15,7 @@
 * [Discussion 8](https://github.com/orgs/OpenLegalLab/discussions/8)
 * [Presentation](https://github.com/user-attachments/files/19644868/8_Challenge.8.-.leX-Ray_Open.Legal.Lab.2025_def.pptx)
 * Begriffsgenerator für Gesetzesrecherchen [Termie](http://161.35.64.99:5000/)
-* [Normie](http://161.35.64.99:5001/)
+* Intelligente Suchmaschine in Gesetzessammlungen [Normie](http://161.35.64.99:5001/)
 
 ## \#10 Chatbot für RAG, Synthese und Rechtsvergleich
 * [Discussion 10](https://github.com/orgs/OpenLegalLab/discussions/10)
