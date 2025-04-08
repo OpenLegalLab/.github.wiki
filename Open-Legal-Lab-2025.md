@@ -33,6 +33,8 @@
 * https://drive.proton.me/urls/GXTJ030C7C#QeUhIGo2IN25
 * Repository: 
 * [Presentation](https://github.com/user-attachments/files/19644980/14_OpenJustice_Team.Presentation_OpenLegalLab.1.pptx)
+* https://deploy-preview-143--cute-sprite-f73207.netlify.app/
+* https://openjustice.ai/
 
 ## \#16 Definitionssuche im Bundesrecht
 * [Discussion 16](https://github.com/orgs/OpenLegalLab/discussions/16) 
