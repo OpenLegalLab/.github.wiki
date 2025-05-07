@@ -5,6 +5,7 @@
 
 ## \#4 Beweisverfügung
 * [Discussion 4](https://github.com/orgs/OpenLegalLab/discussions/4)
+* [Presentation](https://github.com/user-attachments/files/20078274/Beweisverfugung.vorschlagen.-.Ergebnis.der.Challenge.pdf)
 
 ## \#5 Upload und Analyse gescannter PDFs
 * [Discussion 5](https://github.com/orgs/OpenLegalLab/discussions/5)
