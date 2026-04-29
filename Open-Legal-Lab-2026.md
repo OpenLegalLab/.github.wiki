@@ -34,5 +34,5 @@
 
 ## \#13 gricht.li
 * [Discussion](https://github.com/OpenLegalLab/challenges2026/discussions/13)
-* [gricht.li](https://gricht.li/)/
+* [gricht.li](https://gricht.li/)
 
