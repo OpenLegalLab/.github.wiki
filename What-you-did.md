@@ -1,0 +1,1 @@
+[Open Legal Lab 2022](https://github.com/OpenLegalLab/.github/wiki/Open-Legal-Lab-2022)
