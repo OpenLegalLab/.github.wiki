@@ -14,6 +14,7 @@
 * [Discussion](https://github.com/OpenLegalLab/challenges2026/discussions/9)
 
 ## \#10 Contract Review using Reasoning Kits (Clerk)
+* [Discussion](https://github.com/OpenLegalLab/challenges2026/discussions/8)
 * [Discussion](https://github.com/OpenLegalLab/challenges2026/discussions/10)
 
 ## \#11 Open Access Evaluation for AI-Law-Tools
