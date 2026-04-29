@@ -10,7 +10,7 @@
 ## \#5 Eigenes Dateiformat für Schweizer Rechtsschriften
 * [Discussion](https://github.com/OpenLegalLab/challenges2026/discussions/5)
 
-## \#9 C.Law.De - Law as Code
+## \#9 <CLAWDE.IA> – Law as Code
 * [Discussion](https://github.com/OpenLegalLab/challenges2026/discussions/9)
 * [Presentation](https://docs.google.com/presentation/d/1LlR2wYCRZogbHrJq-vnXnQC93kYHz_J3/edit?usp=sharing&ouid=115755130499008150202&rtpof=true&sd=true)
 * [Repository](https://github.com/OpenLegalLab/law_as_code)
