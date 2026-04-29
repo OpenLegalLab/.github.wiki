@@ -13,7 +13,8 @@
 ## \#9 <CLAWDE.IA> – Law as Code
 * [Discussion](https://github.com/OpenLegalLab/challenges2026/discussions/9)
 * [Presentation](https://docs.google.com/presentation/d/1LlR2wYCRZogbHrJq-vnXnQC93kYHz_J3/edit?usp=sharing&ouid=115755130499008150202&rtpof=true&sd=true)
-* [Repository](https://github.com/OpenLegalLab/law_as_code)
+* [Repository law_as_code](https://github.com/OpenLegalLab/law_as_code)
+* [Repository benjamin-arfa/law_as_code_full_project](https://github.com/benjamin-arfa/law_as_code_full_project)
 
 ## \#10 Contract Review using Reasoning Kits (Clerk)
 * [Discussion](https://github.com/OpenLegalLab/challenges2026/discussions/8)
