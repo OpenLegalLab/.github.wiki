@@ -23,6 +23,11 @@
 
 ## \#12 nupla (Nutzungsplanung digital)
 * [Discussion](https://github.com/OpenLegalLab/challenges2026/discussions/12)
+* [Open Legal Lab 2026 - BZO digital Präsentation final.pdf](https://github.com/user-attachments/files/27126914/Open.Legal.Lab.2026.-.BZO.digital.Prasentation.final.pdf)
+* [Open Legal Lab 2026 - BZO digital Präsentation final.pptx](https://github.com/user-attachments/files/27126916/Open.Legal.Lab.2026.-.BZO.digital.Prasentation.final.pptx)
+
+* https://nupla.info/
+* [mail@nupla.info](mailto:mail@nupla.info)
 
 ## \#13 gricht.li
 * [Discussion](https://github.com/OpenLegalLab/challenges2026/discussions/13)
